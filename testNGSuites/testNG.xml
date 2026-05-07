@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+
+    <listeners>
+        <listener class-name="org.perumal.TestUtils.Listeners"> </listener>
+    </listeners>
+
+    <test thread-count="1" name="End to end framework test">
+        <classes>
+            <class name="org.perumal.tests.FormPageTest"/>
+        </classes>
+    </test>
+
+</suite>
